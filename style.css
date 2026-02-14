@@ -1,0 +1,237 @@
+* {
+    margin: 0;
+    padding: 0;
+box-sizing: border-box;
+
+
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 100px;
+    border-bottom: 1px solid #2a2a2a;
+    flex-wrap: wrap;
+
+}
+
+header ul {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+
+}
+
+button:hover{
+    opacity: 0.6;
+}
+
+header ul li {
+    cursor: pointer;
+    font-size: 30px;
+    padding: 20px;
+    font-family: arial;
+}
+header ul li a{
+    text-decoration: none;
+    color: black;
+}
+
+header nav {
+    display: flex;
+    gap: 30px;
+    align-items: center;
+    padding: 10px;
+}
+
+.Login {
+    padding: 20px;
+    font-size: 30px;
+    background-color: black;
+    color: white;
+    border-radius: 30px;
+    cursor: pointer;
+}
+.img{
+height: 100px;
+}
+
+.main{
+    background-color: black;
+   
+    color: white;
+    display: flex;
+    flex-wrap: wrap;
+    padding: 100px;
+    align-items: flex-start;
+    justify-content: space-around;
+margin: auto;
+    border-top: 1px solid #2a2a2a;      /* Top line */
+    border-bottom: 1px solid #2a2a2a;   /* Bottom line */
+    padding: 60px 0;    
+    
+    
+    
+}
+.one{
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    align-items: center;
+
+    
+}
+
+.one select option{
+    background-color: transparent;
+    color: white;
+    
+}
+.one select{
+    background-color: transparent;
+    color: white;
+padding: 20px;
+padding-right: 20px;
+    width: 400px;
+    border-radius: 10px;
+        font-size: 30px;
+
+}
+.one img{
+width: 400px;
+}
+.main h2{
+font-size: 40px;
+font-family: arial;
+margin-bottom: 30px;
+
+}
+.main ul li{
+    list-style: none;
+    display: flex;
+line-height: 50px;
+font-size: 30px;
+padding: 5px;
+font-family: arial;
+}
+.main ul li:hover{
+    text-decoration: underline
+
+}
+
+.main ul li a{
+    text-decoration: none;
+    color: rgb(189, 184, 184);
+    
+}
+.main ul li a:hover{
+    color: antiquewhite;
+}
+.footer-container{
+    background-color: rgb(10, 9, 9);
+    
+    padding: 80px 0;
+}
+.art{
+    height: fit-content;
+}
+.artist{
+    background-color: black;
+    color: aliceblue;
+    display: flex;
+    justify-content: center;
+    padding: 20px;
+    align-items: center;
+    height: fit-content;
+}
+.artist h2{
+font-size: 30px;
+font-family: arial;
+}
+.artist ul{
+    list-style: none;
+    display: flex;
+    flex-direction: row;
+font-size: 30px;
+padding: 5px;
+font-family: arial;
+justify-content: space-around;  
+gap: 30px;
+margin-left: 30px;
+}
+.artist ul li a{
+    color: rgb(189, 184, 184);
+    text-decoration: none;
+}
+.artist ul li a:hover{
+    text-decoration: underline;
+    color:antiquewhite ;
+}
+.footer{
+    background-color: black;
+    height: fit-content;
+    color: white;
+    display: flex;
+    justify-content: space-around;
+    gap: 20px;
+    font-family: arial;
+    flex-wrap: wrap;
+    
+}
+.footerone{
+    font-size: 30px;
+
+    align-items: center;
+    display: flex;
+    gap: 10px;
+    padding: 30px;
+    
+}
+.footerone ul{
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
+}
+.footerone ul li{
+    list-style: none;
+    
+    
+}
+.footerone ul li a{
+    text-decoration: none;
+    color: white;
+    
+}
+.footertwo{
+    font-size: 30px;
+   align-items: center;
+    display: flex;
+        padding: 30px;
+        
+}
+.footertwo ul{
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
+}
+.footertwo ul li{
+    list-style: none;
+    
+    
+}
+.footertwo ul li a{
+    text-decoration: none;
+    color: white;
+    
+}
+.footertwo ul li a:hover{
+    text-decoration: underline;
+    color:antiquewhite ;
+}
+.footerthree{
+     font-size: 30px;
+   align-items: center;
+    display: flex;
+        padding: 30px;
+}
